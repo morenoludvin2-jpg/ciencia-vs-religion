@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ciencia vs. Religión | Debate IA</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="page">
+    <header class="hero">
+      <span class="eyebrow">DEBATE CON INTELIGENCIA ARTIFICIAL</span>
+      <h1>Ciencia <span>vs.</span> Religión</h1>
+      <p>Dos perspectivas, un mismo tema y una conversación dirigida por ti.</p>
+    </header>
+
+    <section class="topic-panel">
+      <label for="topic">Tema del debate</label>
+      <input
+        id="topic"
+        type="text"
+        maxlength="500"
+        value="¿La ciencia y la religión pueden explicar juntas el origen del universo?"
+        placeholder="Escribe el tema que quieres debatir"
+      >
+      <p class="hint">Puedes cambiar el tema antes de iniciar el debate.</p>
+    </section>
+
+    <section class="characters">
+      <article class="character scientist">
+        <div class="avatar">🔬</div>
+        <div>
+          <h2>El científico</h2>
+          <p>Razón, investigación y evidencias.</p>
+          <span class="tag">Gemini 1</span>
+        </div>
+      </article>
+      <article class="character religious">
+        <div class="avatar">📖</div>
+        <div>
+          <h2>El religioso</h2>
+          <p>Fe, espiritualidad y creencias.</p>
+          <span class="tag">Gemini 2</span>
+        </div>
+      </article>
+    </section>
+
+    <section class="debate-panel">
+      <div class="debate-heading">
+        <div>
+          <h2>Conversación</h2>
+          <p id="status" aria-live="polite">Esperando para comenzar</p>
+        </div>
+        <span class="turn-counter" id="turnCounter">0 intervenciones</span>
+      </div>
+
+      <div id="conversation" class="conversation" aria-live="polite">
+        <div class="empty-state" id="emptyState">
+          <div class="empty-icon">💬</div>
+          <h3>El debate todavía no comienza</h3>
+          <p>Presiona “Iniciar debate” para que el científico dé su primera opinión.</p>
+        </div>
+      </div>
+
+      <div class="controls">
+        <button id="startBtn" class="btn btn-primary">▶ Iniciar debate</button>
+        <button id="nextBtn" class="btn btn-secondary" disabled>↪ Siguiente respuesta</button>
+        <button id="pauseBtn" class="btn btn-quiet" disabled>Ⅱ Pausar</button>
+        <button id="resetBtn" class="btn btn-reset">↻ Reiniciar</button>
+      </div>
+      <p class="control-help">El debate avanza únicamente cuando presionas el botón de respuesta.</p>
+    </section>
+
+    <footer>
+      Proyecto académico · HTML, CSS, JavaScript, Node.js y Gemini API
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
